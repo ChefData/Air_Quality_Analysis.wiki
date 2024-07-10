@@ -79,3 +79,23 @@ You must set up three files to help simplify configuration management and enhanc
     DATABASE = 'your_database_name'
     PORT = 'your_database_port'
     ```
+
+## Data processing
+
+To run the data processing and loading script, use the following command:
+
+```sh
+python main.py
+```
+
+This will fetch, process, and load the latest air quality data into the PostgreSQL database.
+
+## Running the application
+
+1. **Run the Application:**
+
+   ```bash
+   streamlit run streamlit_app.py
+   ```
+
+2. **Open your web browser and go to `http://localhost:8501` to view the application.**
