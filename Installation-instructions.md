@@ -1,5 +1,3 @@
-# Installation instructions
-
 Follow these instructions to set up and install the project on your local machine.
 
 > [!Prerequisites]
